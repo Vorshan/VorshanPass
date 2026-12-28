@@ -1,6 +1,6 @@
 # CQRS and MediatR
 
-OpenLicense implements **CQRS** (Command Query Responsibility Segregation) using **MediatR** to separate reads from writes.
+VorshanPass implements **CQRS** (Command Query Responsibility Segregation) using **MediatR** to separate reads from writes.
 
 ## CQRS Flow
 
@@ -46,7 +46,7 @@ flowchart TD
 
 ## Pipeline Behavior (Automatic Validation)
 
-OpenLicense uses **FluentValidation** with pipeline behavior to validate commands/queries automatically.
+VorshanPass uses **FluentValidation** with pipeline behavior to validate commands/queries automatically.
 
 The `ValidationBehavior<TRequest, TResponse>` in `Application/Common/ValidationBehavior.cs` implements `IPipelineBehavior<TRequest, TResponse>`. Before each handler executes, it looks up any FluentValidation validators registered for the request type, validates all rules, and throws a `ValidationException` if any failures are found. If validation passes, it calls the next delegate in the pipeline.
 

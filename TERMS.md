@@ -4,11 +4,11 @@
 
 ## 1. Acceptance of Terms
 
-These Terms of Use govern your access to and use of the **OpenLicense Cloud Platform** — the managed, multi-tenant SaaS service hosted and operated by the platform provider (the "Service"). This includes the Developer Dashboard, Licensing API, SDKs, and any associated interfaces provided through the hosted application.
+These Terms of Use govern your access to and use of the **VorshanPass Cloud Platform** — the managed, multi-tenant SaaS service hosted and operated by the platform provider (the "Service"). This includes the Developer Dashboard, Licensing API, SDKs, and any associated interfaces provided through the hosted application.
 
-By registering an account, accessing, or using the OpenLicense Cloud Platform, you agree to be bound by these Terms. If you do not agree, you must not use the Service.
+By registering an account, accessing, or using the VorshanPass Cloud Platform, you agree to be bound by these Terms. If you do not agree, you must not use the Service.
 
-**Note:** These terms apply exclusively to the cloud-hosted version of OpenLicense. They do not govern self-hosted, self-managed, or community-deployed instances of OpenLicense, which are subject to their own deployment-specific terms and governed by the applicable open-source license.
+**Note:** These terms apply exclusively to the cloud-hosted version of VorshanPass. They do not govern self-hosted, self-managed, or community-deployed instances of VorshanPass, which are subject to their own deployment-specific terms and governed by the applicable open-source license.
 
 ## 2. Developer Account and API Keys
 
@@ -16,7 +16,7 @@ You must register for an account to generate API keys, manage products, issue li
 
 ## 3. Usage Limits and Licensing Rules
 
-OpenLicense Cloud provides tiered resource quotas, including maximum products, licenses, API keys, and activations per account. You agree not to bypass, attempt to bypass, or exploit any quotas, rate limits, or platform restrictions. The Service may not be used to distribute, authorize, or validate illegal software licenses or to facilitate unlawful activity.
+VorshanPass Cloud provides tiered resource quotas, including maximum products, licenses, API keys, and activations per account. You agree not to bypass, attempt to bypass, or exploit any quotas, rate limits, or platform restrictions. The Service may not be used to distribute, authorize, or validate illegal software licenses or to facilitate unlawful activity.
 
 ## 4. Service Availability
 
@@ -40,13 +40,13 @@ Upon termination, your access to the Service will cease, and you will no longer 
 
 ## 7. Intellectual Property
 
-All content, branding, and intellectual property belonging to the OpenLicense Cloud Platform — including dashboards, APIs, and documentation — remain the property of the platform provider. Your content (e.g., product metadata, license definitions) remains yours.
+All content, branding, and intellectual property belonging to the VorshanPass Cloud Platform — including dashboards, APIs, and documentation — remain the property of the platform provider. Your content (e.g., product metadata, license definitions) remains yours.
 
 ## 8. Limitation of Liability
 
 THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
 
-IN NO EVENT SHALL OPENLICENSE, ITS OPERATORS, OR AFFILIATED PARTIES BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING WITHOUT LIMITATION LOSS OF DATA, LOSS OF REVENUE, BUSINESS INTERRUPTION, OR LOSS OF SOFTWARE LICENSE REVENUE, ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF OR INABILITY TO USE THE SERVICE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+IN NO EVENT SHALL VORSHANPASS, ITS OPERATORS, OR AFFILIATED PARTIES BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING WITHOUT LIMITATION LOSS OF DATA, LOSS OF REVENUE, BUSINESS INTERRUPTION, OR LOSS OF SOFTWARE LICENSE REVENUE, ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF OR INABILITY TO USE THE SERVICE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
 ## 9. Changes to Terms
 

@@ -1,6 +1,6 @@
 # Error Handling
 
-OpenLicense uses **ExceptionHandlingMiddleware** to catch exceptions and return appropriate HTTP responses.
+VorshanPass uses **ExceptionHandlingMiddleware** to catch exceptions and return appropriate HTTP responses.
 
 ## Middleware Pipeline
 

@@ -1,6 +1,6 @@
 # Database Design
 
-OpenLicense uses **PostgreSQL** with **Entity Framework Core** 9.0 and **Npgsql** 9.0.4.
+VorshanPass uses **PostgreSQL** with **Entity Framework Core** 9.0 and **Npgsql** 9.0.4.
 
 Tests use **SQLite** (file-based, disposable) for fast, self-contained integration testing. Each test creates its own `test_{guid}.db` file with `Pooling=false`, which is automatically deleted when the test suite completes.
 

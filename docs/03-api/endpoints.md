@@ -1,6 +1,6 @@
 # API Endpoints
 
-OpenLicense exposes a versioned REST API with the prefix `/api/v1`.
+VorshanPass exposes a versioned REST API with the prefix `/api/v1`.
 
 ## Base URL
 

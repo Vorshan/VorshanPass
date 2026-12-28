@@ -41,8 +41,8 @@ kill_port() {
     fi
 }
 
-echo -e "\n${CYAN}=== Iniciando OpenLicense ===${NC}"
-echo -e "${YELLOW}Backend: (Backend/OpenLicense.Api/)${NC}"
+echo -e "\n${CYAN}=== Iniciando VorshanPass ===${NC}"
+echo -e "${YELLOW}Backend: (Backend/VorshanPass.Api/)${NC}"
 echo -e "${YELLOW}Frontend: (Frontend/)\n${NC}"
 
 # PIDs monitorados
@@ -75,7 +75,7 @@ trap cleanup SIGINT SIGTERM
 
 # Inicia backend
 (
-    cd Backend/OpenLicense.Api
+    cd Backend/VorshanPass.Api
     dotnet watch run
 ) &
 pids+=($!)

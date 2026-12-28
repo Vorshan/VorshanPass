@@ -1,11 +1,11 @@
-# OpenLicense
+# VorshanPass
 
 Self-hosted licensing platform for software vendors, SaaS teams, and digital product businesses that need to manage licenses, API access, activations, and operational visibility from one place.
 
 
-## Why OpenLicense
+## Why VorshanPass
 
-OpenLicense helps teams automate the lifecycle of software access:
+VorshanPass helps teams automate the lifecycle of software access:
 
 - manage product licenses and client activations
 - issue and revoke API keys securely
@@ -20,7 +20,7 @@ It is designed for teams that want a SaaS-style control layer without depending 
 
 ```mermaid
 flowchart LR
-    subgraph Backend["Backend (.NET 9)"]
+    subgraph Backend["Backend (.NET 10)"]
         Api["Api\nControllers"] --> App["Application\nCommands/Queries"]
         App --> Domain["Domain\nEntities"]
         Infra["Infrastructure\nDB/Services"] --> App
@@ -38,7 +38,7 @@ flowchart LR
 ```bash
 # 1. Clone the repository
 git clone <repo-url>
-cd OpenLicense
+cd VorshanPass
 
 # 2. Configure environment variables
 cp .env.example .env

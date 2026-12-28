@@ -2,24 +2,24 @@
 
 ## Overview
 
-OpenLicense follows **Clean Architecture** with **CQRS** (Command Query Responsibility Segregation) via MediatR. The application is divided into 4 independent layers with well-defined responsibilities.
+VorshanPass follows **Clean Architecture** with **CQRS** (Command Query Responsibility Segregation) via MediatR. The application is divided into 4 independent layers with well-defined responsibilities.
 
 ## Dependency Diagram
 
 ```mermaid
 graph TD
-    subgraph "OpenLicense"
+    subgraph "VorshanPass"
         subgraph "Api Layer"
-            Api["OpenLicense.Api\n(Controllers, Program.cs, Middleware)"]
+            Api["VorshanPass.Api\n(Controllers, Program.cs, Middleware)"]
         end
         subgraph "Application Layer"
-            App["OpenLicense.Application\n(Interfaces, Commands,\nQueries, Handlers, DTOs)"]
+            App["VorshanPass.Application\n(Interfaces, Commands,\nQueries, Handlers, DTOs)"]
         end
         subgraph "Domain Layer"
-            Domain["OpenLicense.Domain\n(Entities only)\nNO dependencies"]
+            Domain["VorshanPass.Domain\n(Entities only)\nNO dependencies"]
         end
         subgraph "Infrastructure Layer"
-            Infra["OpenLicense.Infrastructure\n(DB, Services, Auth, Middleware)"]
+            Infra["VorshanPass.Infrastructure\n(DB, Services, Auth, Middleware)"]
         end
     end
 
@@ -45,28 +45,28 @@ graph TD
 
 ## Layers
 
-### 1. Domain (`OpenLicense.Domain`)
+### 1. Domain (`VorshanPass.Domain`)
 
 - **Responsibility:** Entities and intrinsic business rules
 - **Dependencies:** None
 - **Contains:** POCO entities / DTOs
 
 
-### 2. Application (`OpenLicense.Application`)
+### 2. Application (`VorshanPass.Application`)
 
 - **Responsibility:** Application boundary — defines interfaces, commands, queries, handlers
 - **Dependencies:** Domain
 - **Contains:** DTOs, Service Interfaces, MediatR Commands/Queries, Handlers
 
 
-### 3. Infrastructure (`OpenLicense.Infrastructure`)
+### 3. Infrastructure (`VorshanPass.Infrastructure`)
 
 - **Responsibility:** Concrete implementations — database, auth, middleware
 - **Dependencies:** Application, Domain
 - **Contains:** Implemented services, DbContext, Auth handlers
 
 
-### 4. Api (`OpenLicense.Api`)
+### 4. Api (`VorshanPass.Api`)
 
 - **Responsibility:** HTTP entry point, controllers, startup
 - **Dependencies:** Application, Infrastructure, Domain

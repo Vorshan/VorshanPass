@@ -6,7 +6,7 @@
 The `start.sh` script at the project root starts both the backend and frontend in a single step. Make it executable and run it.
 
 The script starts:
-- **Backend:** `dotnet run` in `Backend/OpenLicense.Api/`
+- **Backend:** `dotnet run` in `Backend/VorshanPass.Api/`
 - **Frontend:** `npm run dev` in `Frontend/`
 - Handles both on terminal close (SIGINT/SIGTERM)
 
@@ -14,7 +14,7 @@ The script starts:
 
 #### Backend
 
-Navigate to `Backend/OpenLicense.Api/`, run `dotnet restore` to restore packages, then `dotnet run` to start the server.
+Navigate to `Backend/VorshanPass.Api/`, run `dotnet restore` to restore packages, then `dotnet run` to start the server.
 
 The backend runs on `http://localhost:5000` or `http://localhost:5049` (if configured in `launchSettings.json`).
 
@@ -28,40 +28,40 @@ The frontend runs on `http://localhost:3000`.
 
 ### Create Migration
 
-Navigate to `Backend/OpenLicense.Infrastructure/` and run:
+Navigate to `Backend/VorshanPass.Infrastructure/` and run:
 
 ```bash
-dotnet ef migrations add MigrationName --startup-project ../OpenLicense.Api
+dotnet ef migrations add MigrationName --startup-project ../VorshanPass.Api
 ```
 
 This generates a migration file from model changes. The `--startup-project` flag points to the API project which holds the EF configuration.
 
 ### Apply Migration
 
-Navigate to `Backend/OpenLicense.Infrastructure/` and run:
+Navigate to `Backend/VorshanPass.Infrastructure/` and run:
 
 ```bash
-dotnet ef database update --startup-project ../OpenLicense.Api
+dotnet ef database update --startup-project ../VorshanPass.Api
 ```
 
 This applies pending migrations to the database. For the first deployment, running this command will create the database schema from scratch.
 
 ### Remove Last Migration (local)
 
-Navigate to `Backend/OpenLicense.Infrastructure/` and run:
+Navigate to `Backend/VorshanPass.Infrastructure/` and run:
 
 ```bash
-dotnet ef migrations remove --startup-project ../OpenLicense.Api
+dotnet ef migrations remove --startup-project ../VorshanPass.Api
 ```
 
 Removes the last migration (local development only, use with caution in shared environments).
 
 ### Generate Migration SQL
 
-Navigate to `Backend/OpenLicense.Infrastructure/` and run:
+Navigate to `Backend/VorshanPass.Infrastructure/` and run:
 
 ```bash
-dotnet ef migrations script --id 20240101000000 --startup-project ../OpenLicense.Api
+dotnet ef migrations script --id 20240101000000 --startup-project ../VorshanPass.Api
 ```
 
 Generates a SQL script from migrations, useful for manual database updates or CI/CD pipelines.
@@ -84,7 +84,7 @@ Generates a SQL script from migrations, useful for manual database updates or CI
 flowchart TD
     subgraph "Local Machine / Server"
         subgraph Docker["Docker Compose"]
-            ApiContainer["OpenLicense.Api\n.NET 9 Container\nPort 5000"]
+            ApiContainer["VorshanPass.Api\n.NET 10 Container\nPort 5000"]
             DbContainer["PostgreSQL 15\nPort 5432"]
             FrontendContainer["React 19\nNginx Proxy\nPort 3000"]
         end
@@ -127,11 +127,11 @@ flowchart TD
 
 ### Create a New Entity
 
-1. Create entity class -> `Backend/OpenLicense.Domain/Entities/MyEntity.cs`
-2. Add DbSet -> `Backend/OpenLicense.Infrastructure/Persistence/AppDbContext.cs`
-3. Create migration -> from `Backend/OpenLicense.Infrastructure/`: `dotnet ef migrations add AddMyEntity --startup-project ../OpenLicense.Api`
-4. Apply migration -> from `Backend/OpenLicense.Infrastructure/`: `dotnet ef database update --startup-project ../OpenLicense.Api`
+1. Create entity class -> `Backend/VorshanPass.Domain/Entities/MyEntity.cs`
+2. Add DbSet -> `Backend/VorshanPass.Infrastructure/Persistence/AppDbContext.cs`
+3. Create migration -> from `Backend/VorshanPass.Infrastructure/`: `dotnet ef migrations add AddMyEntity --startup-project ../VorshanPass.Api`
+4. Apply migration -> from `Backend/VorshanPass.Infrastructure/`: `dotnet ef database update --startup-project ../VorshanPass.Api`
 
 ### Validate Requests
 
-Create a validator class in `Backend/OpenLicense.Application/Validators/MyRequestValidator.cs` that inherits from `AbstractValidator<MyRequest>`. Add `RuleFor(x => x.Name).NotEmpty().MaximumLength(40)` style rules. The `ValidationBehavior` pipeline will apply validation automatically.
+Create a validator class in `Backend/VorshanPass.Application/Validators/MyRequestValidator.cs` that inherits from `AbstractValidator<MyRequest>`. Add `RuleFor(x => x.Name).NotEmpty().MaximumLength(40)` style rules. The `ValidationBehavior` pipeline will apply validation automatically.

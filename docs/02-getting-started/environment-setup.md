@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 - [Node.js 20+](https://nodejs.org/)
 - [PostgreSQL 15+](https://www.postgresql.org/) (production database)
 - [Docker](https://www.docker.com/) (optional but recommended)
@@ -12,8 +12,8 @@
 ## Clone the Project
 
 ```bash
-git clone https://github.com/Merctxt/OpenLicense.git
-cd OpenLicense
+git clone https://github.com/Merctxt/VorshanPass.git
+cd VorshanPass
 ```
 
 ## Environment Configuration
@@ -48,8 +48,8 @@ Important settings in `appsettings.json`:
 ```text
 database_connection=...  # or DATABASE_CONNECTION (env var)
 Jwt__SecretKey=...
-Jwt__Issuer=OpenLicenseApi
-Jwt__Audience=OpenLicenseApiUsers
+Jwt__Issuer=VorshanPassApi
+Jwt__Audience=VorshanPassApiUsers
 REGISTRATION_ENABLED=true
 FrontendUrl=http://localhost:3000
 ReportSettings__IntervalMinutes=4320
@@ -63,7 +63,7 @@ In `Frontend/.env.development`, set:
 
 ```text
 VITE_API_URL=http://localhost:5000
-VITE_SOURCE_URL=https://github.com/Merctxt/OpenLicense
+VITE_SOURCE_URL=https://github.com/Vorshan/VorshanPass
 VITE_REGISTRATION_ENABLED=true
 ```
 

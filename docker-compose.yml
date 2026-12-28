@@ -6,14 +6,14 @@ services:
   api:
     build:
       context: ./Backend
-      dockerfile: OpenLicense.Api/Dockerfile
+      dockerfile: VorshanPass.Api/Dockerfile
     environment:
       - ASPNETCORE_ENVIRONMENT=${ASPNETCORE_ENVIRONMENT:-Production}
       - ASPNETCORE_URLS=http://+:5000
       - database_connection=${DATABASE_CONNECTION}
       - Jwt__SecretKey=${JWT_SECRET_KEY}
-      - Jwt__Issuer=${JWT_ISSUER:-OpenLicenseApi}
-      - Jwt__Audience=${JWT_AUDIENCE:-OpenLicenseApiUsers}
+      - Jwt__Issuer=${JWT_ISSUER:-VorshanPassApi}
+      - Jwt__Audience=${JWT_AUDIENCE:-VorshanPassApiUsers}
       - REGISTRATION_ENABLED=${REGISTRATION_ENABLED:-true}
 
       - Email__Host=${Email__Host}

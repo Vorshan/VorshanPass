@@ -1,4 +1,4 @@
-# OpenLicense Documentation
+# VorshanPass Documentation
 
 Complete software license and activation management system.
 
@@ -16,12 +16,12 @@ Complete software license and activation management system.
 
 ```mermaid
 graph TD
-    subgraph OpenLicense
-        subgraph Backend[".NET 9 Web API"]
-            Domain["OpenLicense.Domain\n(Entities - inner layer)"]
-            Application["OpenLicense.Application\n(Interfaces, Commands, Queries, Handlers)"]
-            Infrastructure["OpenLicense.Infrastructure\n(DB, Services, Auth, Middleware)"]
-            Api["OpenLicense.Api\n(Controllers, Program.cs)"]
+    subgraph VorshanPass
+        subgraph Backend[".NET 10 Web API"]
+            Domain["VorshanPass.Domain\n(Entities - inner layer)"]
+            Application["VorshanPass.Application\n(Interfaces, Commands, Queries, Handlers)"]
+            Infrastructure["VorshanPass.Infrastructure\n(DB, Services, Auth, Middleware)"]
+            Api["VorshanPass.Api\n(Controllers, Program.cs)"]
         end
         Frontend["Frontend\n(React 19 + Vite)"]
         Tests["Tests\n(xUnit + FluentAssertions + SQLite)"]
@@ -46,7 +46,7 @@ graph TD
 ```mermaid
 pie showData
     title Technology Stack Distribution
-    "ASP.NET Core 9.0" : 25
+    "ASP.NET Core 10.0" : 25
     "Entity Framework Core 9.0" : 20
     "PostgreSQL 15+" : 15
     "SQLite (tests)" : 5
@@ -58,7 +58,7 @@ pie showData
 
 | Layer | Technology | Version |
 |-------|-----------|---------|
-| **API Framework** | ASP.NET Core | 9.0 |
+| **API Framework** | ASP.NET Core | 10.0 |
 | **Language** | C# | 12+ |
 | **ORM** | Entity Framework Core | 9.0.17 |
 | **Database** | PostgreSQL | 15+ |
