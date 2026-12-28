@@ -53,7 +53,7 @@ export default function Login() {
             </button>
           )}
           <div className="d-flex flex-column justify-content-center align-items-center mb-4">
-            <h1 className="h4 d-flex align-items-center gap-2" style={{ fontFamily: "'DynaPuff', cursive", fontWeight: '600' }}><img src="/favicon.svg" alt="" style={{ height: '24px' }} />OpenLicense</h1>
+            <h1 className="h4 d-flex align-items-center gap-2" style={{ fontFamily: "'DynaPuff', cursive", fontWeight: '600' }}><img src="/favicon.svg" alt="" style={{ height: '24px' }} />VorshanPass</h1>
             <p className="text-body-secondary mb-0">Sign in to your account</p>
           </div>
           <form onSubmit={handleSubmit}>

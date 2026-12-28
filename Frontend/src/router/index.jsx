@@ -29,7 +29,7 @@ function RouteTitle() {
   const title = titleMap[pathname]
 
   useEffect(() => {
-    document.title = title ? `OpenLicense — ${title}` : 'OpenLicense'
+    document.title = title ? `VorshanPass — ${title}` : 'VorshanPass'
   }, [title])
 
   return null

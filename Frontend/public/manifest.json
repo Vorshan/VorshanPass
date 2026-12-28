@@ -1,7 +1,7 @@
 {
-  "name": "OpenLicense",
-  "short_name": "OpenLicense",
-  "description": "OpenLicense Application",
+  "name": "VorshanPass",
+  "short_name": "VorshanPass",
+  "description": "VorshanPass Application",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
