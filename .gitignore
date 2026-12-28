@@ -24,6 +24,11 @@ dist
 dist-ssr
 *.local
 
+# Runtime caches (created in repo when HOME points to project dir)
+ASP.NET/
+NuGet/
+npm-cache/
+
 # Editor
 .vscode/*
 !.vscode/extensions.json
