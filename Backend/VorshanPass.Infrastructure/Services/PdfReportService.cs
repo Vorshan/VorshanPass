@@ -1,10 +1,10 @@
-using OpenLicense.Application.DTOs;
-using OpenLicense.Application.Services.Interfaces;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Application.Services.Interfaces;
 using QuestPDF.Fluent;
 using QuestPDF.Helpers;
 using QuestPDF.Infrastructure;
 
-namespace OpenLicense.Infrastructure.Services;
+namespace VorshanPass.Infrastructure.Services;
 
 public class PdfReportService : IPdfReportService
 {
@@ -40,7 +40,7 @@ public class PdfReportService : IPdfReportService
                     {
                         hr.ConstantItem(4).Background(Colors.Blue.Medium);
                         hr.ConstantItem(6);
-                        hr.RelativeItem().Text("OpenLicense").FontColor(Colors.Grey.Darken3).Bold().FontSize(26);
+                        hr.RelativeItem().Text("VorshanPass").FontColor(Colors.Grey.Darken3).Bold().FontSize(26);
                     });
                     col.Item().PaddingTop(8).Row(hr2 =>
                     {
@@ -191,13 +191,13 @@ public class PdfReportService : IPdfReportService
                     {
                         fr.ConstantItem(4).Background(Colors.Blue.Medium);
                         fr.ConstantItem(6);
-                        fr.RelativeItem().Text("OpenLicense — License Management System").FontColor(Colors.Grey.Medium).FontSize(8);
+                        fr.RelativeItem().Text("VorshanPass — License Management System").FontColor(Colors.Grey.Medium).FontSize(8);
                     });
                     col.Item().PaddingTop(8).Row(fr2 =>
                     {
                         fr2.ConstantItem(4).Background(Colors.Blue.Medium);
                         fr2.ConstantItem(6);
-                        fr2.RelativeItem().Text($"© {DateTime.UtcNow:yyyy} OpenLicense. Confidential.").FontColor(Colors.Grey.Medium).FontSize(8);
+                        fr2.RelativeItem().Text($"© {DateTime.UtcNow:yyyy} VorshanPass. Confidential.").FontColor(Colors.Grey.Medium).FontSize(8);
                     });
                 });
             });

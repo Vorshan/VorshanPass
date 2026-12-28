@@ -1,10 +1,10 @@
-using OpenLicense.Application.DTOs;
-using OpenLicense.Application.Services.Interfaces;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Application.Services.Interfaces;
+using VorshanPass.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
-using OpenLicense.Infrastructure.Data;
+using VorshanPass.Infrastructure.Data;
 
-namespace OpenLicense.Infrastructure.Services;
+namespace VorshanPass.Infrastructure.Services;
 
 public class ProductService : IProductService
 {

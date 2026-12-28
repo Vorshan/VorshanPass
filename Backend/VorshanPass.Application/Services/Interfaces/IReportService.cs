@@ -1,6 +1,6 @@
-using OpenLicense.Application.DTOs;
+using VorshanPass.Application.DTOs;
 
-namespace OpenLicense.Application.Services.Interfaces;
+namespace VorshanPass.Application.Services.Interfaces;
 
 public interface IReportService
 {

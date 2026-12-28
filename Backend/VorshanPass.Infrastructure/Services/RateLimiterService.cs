@@ -1,7 +1,7 @@
-using OpenLicense.Application.Services.Interfaces;
+using VorshanPass.Application.Services.Interfaces;
 using System.Collections.Concurrent;
 
-namespace OpenLicense.Infrastructure.Services;
+namespace VorshanPass.Infrastructure.Services;
 
 /// <summary>
 /// In-memory sliding-window rate limiter. Thread-safe. No external dependencies.

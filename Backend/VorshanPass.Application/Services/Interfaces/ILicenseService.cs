@@ -1,7 +1,7 @@
-using OpenLicense.Application.DTOs;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Domain.Entities;
 
-namespace OpenLicense.Application.Services.Interfaces;
+namespace VorshanPass.Application.Services.Interfaces;
 
 public interface ILicenseService
 {

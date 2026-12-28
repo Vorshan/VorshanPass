@@ -1,13 +1,13 @@
 using System.Runtime.CompilerServices;
 
-namespace OpenLicense.Tests;
+namespace VorshanPass.Tests;
 
 internal static class TestEnvironment
 {
-    internal const string JwtSecret = "OpenLicense.Tests-only-signing-key-123456";
-    internal const string JwtIssuer = "OpenLicenseApi";
-    internal const string JwtAudience = "OpenLicenseApiUsers";
-    internal const string DatabaseConnection = "Host=localhost;Database=OpenLicenseTests;Username=test;Password=test";
+    internal const string JwtSecret = "VorshanPass.Tests-only-signing-key-123456";
+    internal const string JwtIssuer = "VorshanPassApi";
+    internal const string JwtAudience = "VorshanPassApiUsers";
+    internal const string DatabaseConnection = "Host=localhost;Database=VorshanPassTests;Username=test;Password=test";
 
     [ModuleInitializer]
     internal static void Initialize()

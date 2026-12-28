@@ -1,4 +1,4 @@
-namespace OpenLicense.Tests.Features.Products;
+namespace VorshanPass.Tests.Features.Products;
 
 public class CreateProductTests : TestBase
 {

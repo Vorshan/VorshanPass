@@ -1,11 +1,11 @@
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
-using OpenLicense.Infrastructure.Auth;
+using VorshanPass.Infrastructure.Auth;
 using System.Text;
 using System.Text.Encodings.Web;
 
-namespace OpenLicense.Api.Middleware.Auth
+namespace VorshanPass.Api.Middleware.Auth
 {
     public static class AuthExtensions
     {

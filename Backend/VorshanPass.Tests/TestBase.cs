@@ -1,4 +1,4 @@
-namespace OpenLicense.Tests;
+namespace VorshanPass.Tests;
 
 public abstract class TestBase : IAsyncLifetime
 {
@@ -125,8 +125,8 @@ public abstract class TestBase : IAsyncLifetime
         };
 
         var token = new JwtSecurityToken(
-            issuer: "OpenLicenseApi",
-            audience: "OpenLicenseApiUsers",
+            issuer: "VorshanPassApi",
+            audience: "VorshanPassApiUsers",
             claims: claims,
             expires: DateTime.UtcNow.AddMinutes(30),
             signingCredentials: credentials);

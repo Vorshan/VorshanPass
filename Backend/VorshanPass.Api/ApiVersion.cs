@@ -1,4 +1,4 @@
-namespace OpenLicense.Api
+namespace VorshanPass.Api
 {
     public static class ApiVersion
     {

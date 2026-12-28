@@ -5,13 +5,13 @@ using OpenTelemetry.Metrics;
 using OpenTelemetry.Resources;
 using OpenTelemetry.Trace;
 
-namespace OpenLicense.Api.Middleware.Observability
+namespace VorshanPass.Api.Middleware.Observability
 {
     public static class TelemetryExtensions
     {
         public static IHostApplicationBuilder AddOpenTelemetry(
             this IHostApplicationBuilder builder,
-            string serviceName = "OpenLicenseApi")
+            string serviceName = "VorshanPassApi")
         {
             var endpoint = builder.Configuration["OTEL_EXPORTER_OTLP_ENDPOINT"];
             if (string.IsNullOrWhiteSpace(endpoint))

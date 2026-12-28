@@ -3,13 +3,13 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
 using Microsoft.Extensions.Logging;
-using OpenLicense.Infrastructure.Data;
+using VorshanPass.Infrastructure.Data;
 using System.Security.Claims;
 using System.Security.Cryptography;
 using System.Text;
 using System.Text.Encodings.Web;
 
-namespace OpenLicense.Infrastructure.Auth;
+namespace VorshanPass.Infrastructure.Auth;
 
 public sealed class ApiKeyAuthenticationHandler : AuthenticationHandler<AuthenticationSchemeOptions>
 {

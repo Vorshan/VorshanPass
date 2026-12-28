@@ -1,17 +1,17 @@
-﻿
+﻿﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenLicense.Domain", "OpenLicense.Domain\OpenLicense.Domain.csproj", "{778BE29E-7F4F-4A8D-A89D-B1AB7BB3C169}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VorshanPass.Domain", "VorshanPass.Domain\VorshanPass.Domain.csproj", "{778BE29E-7F4F-4A8D-A89D-B1AB7BB3C169}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenLicense.Application", "OpenLicense.Application\OpenLicense.Application.csproj", "{F89A3C1E-D0E8-42B3-B5B6-C45AF9DBC8CB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VorshanPass.Application", "VorshanPass.Application\VorshanPass.Application.csproj", "{F89A3C1E-D0E8-42B3-B5B6-C45AF9DBC8CB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenLicense.Infrastructure", "OpenLicense.Infrastructure\OpenLicense.Infrastructure.csproj", "{64D2F37D-0DFC-43C0-841A-40076BABA311}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VorshanPass.Infrastructure", "VorshanPass.Infrastructure\VorshanPass.Infrastructure.csproj", "{64D2F37D-0DFC-43C0-841A-40076BABA311}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenLicense.Api", "OpenLicense.Api\OpenLicense.Api.csproj", "{FC33051F-CAF6-4E02-B370-FB9A55048B9E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VorshanPass.Api", "VorshanPass.Api\VorshanPass.Api.csproj", "{FC33051F-CAF6-4E02-B370-FB9A55048B9E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenLicense.Tests", "OpenLicense.Tests\OpenLicense.Tests.csproj", "{CB51EEC6-B1AF-4CB8-AC72-7A644EF50CB7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VorshanPass.Tests", "VorshanPass.Tests\VorshanPass.Tests.csproj", "{CB51EEC6-B1AF-4CB8-AC72-7A644EF50CB7}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

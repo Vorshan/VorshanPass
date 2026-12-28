@@ -1,6 +1,6 @@
 using System.Security.Claims;
 
-namespace OpenLicense.Api;
+namespace VorshanPass.Api;
 
 public static class CurrentUserExtensions
 {

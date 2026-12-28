@@ -1,8 +1,8 @@
 using MediatR;
-using OpenLicense.Application.DTOs;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Domain.Entities;
 
-namespace OpenLicense.Application.Commands.Auth;
+namespace VorshanPass.Application.Commands.Auth;
 
 public record RegisterUserCommand(string Name, string Email, string Password) : IRequest<User>;
 public record LoginCommand(string Email, string Password) : IRequest<string>;

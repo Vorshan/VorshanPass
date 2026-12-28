@@ -1,11 +1,11 @@
 using System.IdentityModel.Tokens.Jwt;
 using Microsoft.Extensions.Configuration;
 using Microsoft.IdentityModel.Tokens;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Domain.Entities;
 using System.Security.Claims;
 using System.Text;
 
-namespace OpenLicense.Infrastructure.Auth;
+namespace VorshanPass.Infrastructure.Auth;
 
 public interface IJwtTokenService
 {

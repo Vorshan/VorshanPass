@@ -4,7 +4,7 @@ using System.Diagnostics;
 using System.Net;
 using System.Security.Claims;
 
-namespace OpenLicense.Api.Middleware.Observability
+namespace VorshanPass.Api.Middleware.Observability
 {
     public class AuditMiddleware
     {

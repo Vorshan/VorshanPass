@@ -1,4 +1,4 @@
-namespace OpenLicense.Tests.Features.Auth;
+namespace VorshanPass.Tests.Features.Auth;
 
 public record ErrorMessage(string Message);
 

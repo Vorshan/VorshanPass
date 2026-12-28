@@ -1,4 +1,4 @@
-namespace OpenLicense.Tests;
+namespace VorshanPass.Tests;
 
 public static class TestExtensions
 {

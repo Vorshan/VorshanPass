@@ -1,7 +1,7 @@
 using FluentValidation;
 using MediatR;
 
-namespace OpenLicense.Api;
+namespace VorshanPass.Api;
 
 public class ValidationBehavior<TRequest, TResponse> : IPipelineBehavior<TRequest, TResponse>
     where TRequest : notnull

@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace OpenLicense.Application.DTOs;
+namespace VorshanPass.Application.DTOs;
 
 public class ForgotPasswordRequest
 {

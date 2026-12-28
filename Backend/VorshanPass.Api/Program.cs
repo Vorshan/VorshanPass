@@ -1,19 +1,19 @@
 using Scalar.AspNetCore;
-using OpenLicense.Api.Middleware.Documentation;
-using OpenLicense.Api.Middleware.Observability;
-using OpenLicense.Api.Middleware.Security;
-using OpenLicense.Api.Middleware.ErrorHandling;
-using OpenLicense.Api.Middleware.Auth;
-using OpenLicense.Infrastructure;
-using OpenLicense.Infrastructure.Data;
-using OpenLicense.Infrastructure.Services;
+using VorshanPass.Api.Middleware.Documentation;
+using VorshanPass.Api.Middleware.Observability;
+using VorshanPass.Api.Middleware.Security;
+using VorshanPass.Api.Middleware.ErrorHandling;
+using VorshanPass.Api.Middleware.Auth;
+using VorshanPass.Infrastructure;
+using VorshanPass.Infrastructure.Data;
+using VorshanPass.Infrastructure.Services;
 using DotNetEnv;
 using Microsoft.AspNetCore.HttpOverrides;
 using System.Text.Json.Serialization;
 using Microsoft.AspNetCore.Mvc.Versioning;
 using MediatR;
 
-namespace OpenLicense.Api
+namespace VorshanPass.Api
 {
     public class Program
     {
@@ -24,7 +24,7 @@ namespace OpenLicense.Api
             var builder = WebApplication.CreateBuilder(args);
 
             // ── Telemetry (Traces + Metrics + Logs → OpenObserve) ────────
-            builder.AddOpenTelemetry("OpenLicenseApi");
+            builder.AddOpenTelemetry("VorshanPassApi");
 
             // ── Controllers ──────────────────────────────────────────────
             builder.Services.AddControllers().AddJsonOptions(options =>
@@ -46,7 +46,7 @@ namespace OpenLicense.Api
             // ── MediatR ──────────────────────────────────────────────────
             builder.Services.AddMediatR(cfg =>
             {
-                cfg.RegisterServicesFromAssembly(typeof(OpenLicense.Application.Commands.Auth.RegisterUserCommand).Assembly);
+                cfg.RegisterServicesFromAssembly(typeof(VorshanPass.Application.Commands.Auth.RegisterUserCommand).Assembly);
                 cfg.AddBehavior(typeof(IPipelineBehavior<,>), typeof(ValidationBehavior<,>));
             });
 
@@ -69,7 +69,7 @@ namespace OpenLicense.Api
             app.MapOpenApi();
             app.MapScalarApiReference(options =>
             {
-                options.Title = "OpenLicense API";
+                options.Title = "VorshanPass API";
                 options.Theme = ScalarTheme.Alternate;
             });
 

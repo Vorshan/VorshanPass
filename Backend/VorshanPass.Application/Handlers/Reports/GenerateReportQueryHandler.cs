@@ -1,8 +1,8 @@
-using OpenLicense.Application.Queries.Reports;
-using OpenLicense.Application.Services.Interfaces;
+using VorshanPass.Application.Queries.Reports;
+using VorshanPass.Application.Services.Interfaces;
 using MediatR;
 
-namespace OpenLicense.Application.Handlers.Reports;
+namespace VorshanPass.Application.Handlers.Reports;
 
 public class GenerateReportQueryHandler : IRequestHandler<GenerateReportQuery, byte[]>
 {

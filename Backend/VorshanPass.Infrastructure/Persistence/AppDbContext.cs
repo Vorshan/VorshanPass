@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Domain.Entities;
 
-namespace OpenLicense.Infrastructure.Data
+namespace VorshanPass.Infrastructure.Data
 {
     public class AppDbContext : DbContext
     {

@@ -2,13 +2,13 @@ using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Versioning;
-using OpenLicense.Api;
-using OpenLicense.Application.Commands.Licenses;
-using OpenLicense.Application.DTOs;
-using OpenLicense.Application.Queries.Licenses;
-using OpenLicense.Infrastructure.Auth;
+using VorshanPass.Api;
+using VorshanPass.Application.Commands.Licenses;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Application.Queries.Licenses;
+using VorshanPass.Infrastructure.Auth;
 
-namespace OpenLicense.Api.Controllers;
+namespace VorshanPass.Api.Controllers;
 
 [ApiController]
 [ApiVersion(ApiVersion.Current)]

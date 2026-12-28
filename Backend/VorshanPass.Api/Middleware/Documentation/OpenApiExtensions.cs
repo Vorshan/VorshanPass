@@ -2,10 +2,10 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.OpenApi.Models;
 using System.Text;
-using OpenLicense.Infrastructure.Auth;
+using VorshanPass.Infrastructure.Auth;
 
 
-namespace OpenLicense.Api.Middleware.Documentation
+namespace VorshanPass.Api.Middleware.Documentation
 {
     public static class OpenApiExtensions
     {

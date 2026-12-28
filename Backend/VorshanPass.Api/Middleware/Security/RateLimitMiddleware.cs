@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Http;
-using OpenLicense.Api.Middleware.Auth;
-using OpenLicense.Application.Services.Interfaces;
+using VorshanPass.Api.Middleware.Auth;
+using VorshanPass.Application.Services.Interfaces;
 
-namespace OpenLicense.Api.Middleware.Security
+namespace VorshanPass.Api.Middleware.Security
 {
     /// <summary>
     /// Middleware that applies rate limiting to /api/v1/auth/login and /api/v1/auth/register.

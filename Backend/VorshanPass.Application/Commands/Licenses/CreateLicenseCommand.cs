@@ -1,8 +1,8 @@
 using MediatR;
-using OpenLicense.Application.DTOs;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Domain.Entities;
 
-namespace OpenLicense.Application.Commands.Licenses;
+namespace VorshanPass.Application.Commands.Licenses;
 
 public record CreateLicenseCommand(Guid UserId, Guid ProductId, string Name, DateTime? ExpiresAt, int MaxActivations) : IRequest<License>;
 public record UpdateLicenseCommand(Guid UserId, Guid LicenseId, string? Name, DateTime? ExpiresAt, int? MaxActivations, bool? Status) : IRequest<License>;

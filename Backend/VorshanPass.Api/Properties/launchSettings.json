@@ -1,6 +1,6 @@
 {
   "profiles": {
-    "OpenLicense.Api": {
+    "VorshanPass.Api": {
       "commandName": "Project",
       "dotnetRunMessages": true,
       "launchUrl": "scalar/v1/",

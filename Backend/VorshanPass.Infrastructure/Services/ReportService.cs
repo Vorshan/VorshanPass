@@ -1,9 +1,9 @@
-using OpenLicense.Application.DTOs;
-using OpenLicense.Application.Services.Interfaces;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Application.Services.Interfaces;
 using Microsoft.EntityFrameworkCore;
-using OpenLicense.Infrastructure.Data;
+using VorshanPass.Infrastructure.Data;
 
-namespace OpenLicense.Infrastructure.Services;
+namespace VorshanPass.Infrastructure.Services;
 
 public class ReportService : IReportService
 {

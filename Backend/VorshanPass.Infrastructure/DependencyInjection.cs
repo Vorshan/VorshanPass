@@ -4,13 +4,13 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.IdentityModel.Tokens;
-using OpenLicense.Application.Services.Interfaces;
-using OpenLicense.Infrastructure.Auth;
-using OpenLicense.Infrastructure.Data;
-using OpenLicense.Infrastructure.Services;
+using VorshanPass.Application.Services.Interfaces;
+using VorshanPass.Infrastructure.Auth;
+using VorshanPass.Infrastructure.Data;
+using VorshanPass.Infrastructure.Services;
 using System.Text;
 
-namespace OpenLicense.Infrastructure;
+namespace VorshanPass.Infrastructure;
 
 public static class DependencyInjection
 {

@@ -1,11 +1,11 @@
 using MediatR;
-using OpenLicense.Application.Commands.Auth;
-using OpenLicense.Application.DTOs;
-using OpenLicense.Application.Queries.Auth;
-using OpenLicense.Application.Services.Interfaces;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Application.Commands.Auth;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Application.Queries.Auth;
+using VorshanPass.Application.Services.Interfaces;
+using VorshanPass.Domain.Entities;
 
-namespace OpenLicense.Application.Handlers.Auth;
+namespace VorshanPass.Application.Handlers.Auth;
 
 public class RegisterUserCommandHandler : IRequestHandler<RegisterUserCommand, User>
 {

@@ -1,4 +1,4 @@
-namespace OpenLicense.Tests.Features.Licenses;
+namespace VorshanPass.Tests.Features.Licenses;
 
 public class GetLicensesTests : TestBase
 {

@@ -4,9 +4,9 @@ using MailKit.Net.Smtp;
 using MailKit.Security;
 using MimeKit;
 using MimeKit.Text;
-using OpenLicense.Application.Services.Interfaces;
+using VorshanPass.Application.Services.Interfaces;
 
-namespace OpenLicense.Infrastructure.Services;
+namespace VorshanPass.Infrastructure.Services;
 
 public class EmailService : IEmailService
 {
@@ -24,13 +24,13 @@ public class EmailService : IEmailService
         var email = new MimeMessage();
         email.From.Add(MailboxAddress.Parse(_settings.From));
         email.To.Add(MailboxAddress.Parse(toEmail));
-        email.Subject = "Password Recovery - OpenLicense";
+        email.Subject = "Password Recovery - VorshanPass";
 
         var builder = new BodyBuilder();
         builder.HtmlBody = $@"
             <div style=""font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;"">
                 <h2 style=""color: #333;"">Password Recovery</h2>
-                <p>You requested a password recovery for your OpenLicense account.</p>
+                <p>You requested a password recovery for your VorshanPass account.</p>
                 <p>Your recovery token is:</p>
                 <div style=""background-color: #f4f4f4; padding: 15px; text-align: center; font-size: 24px; font-weight: bold; letter-spacing: 5px; border-radius: 5px; margin: 20px 0; word-break: break-all; overflow-wrap: break-word;"">
                     {token}
@@ -40,9 +40,9 @@ public class EmailService : IEmailService
             </div>
         ";
         builder.TextBody = $@"
-            Password Recovery - OpenLicense
+            Password Recovery - VorshanPass
 
-            You requested a password recovery for your OpenLicense account.
+            You requested a password recovery for your VorshanPass account.
 
             Your recovery token is: {token}
 

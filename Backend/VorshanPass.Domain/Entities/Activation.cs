@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
-namespace OpenLicense.Domain.Entities;
+namespace VorshanPass.Domain.Entities;
 
 public class Activation
 {

@@ -1,4 +1,4 @@
-namespace OpenLicense.Application.Services.Interfaces;
+namespace VorshanPass.Application.Services.Interfaces;
 
 public interface IRateLimiterService
 {

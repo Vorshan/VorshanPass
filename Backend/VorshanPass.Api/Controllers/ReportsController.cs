@@ -2,10 +2,10 @@ using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Caching.Memory;
-using OpenLicense.Api;
-using OpenLicense.Application.Queries.Reports;
+using VorshanPass.Api;
+using VorshanPass.Application.Queries.Reports;
 
-namespace OpenLicense.Api.Controllers;
+namespace VorshanPass.Api.Controllers;
 
 [ApiController]
 [ApiVersion(ApiVersion.Current)]
@@ -31,7 +31,7 @@ public class ReportsController : ControllerBase
 
         if (_cache.TryGetValue(cacheKey, out byte[]? cachedPdf))
         {
-            var fileName = $"OpenLicense_Report_{DateTime.UtcNow:yyyy-MM-dd}.pdf";
+            var fileName = $"VorshanPass_Report_{DateTime.UtcNow:yyyy-MM-dd}.pdf";
             return File(cachedPdf, "application/pdf", fileName);
         }
 
@@ -43,7 +43,7 @@ public class ReportsController : ControllerBase
 
         _cache.Set(cacheKey, pdfBytes, cacheEntryOptions);
 
-        var fileNameNew = $"OpenLicense_Report_{DateTime.UtcNow:yyyy-MM-dd}.pdf";
+        var fileNameNew = $"VorshanPass_Report_{DateTime.UtcNow:yyyy-MM-dd}.pdf";
         return File(pdfBytes, "application/pdf", fileNameNew);
     }
 }

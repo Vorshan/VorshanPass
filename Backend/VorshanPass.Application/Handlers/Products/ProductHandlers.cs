@@ -1,11 +1,11 @@
 using MediatR;
-using OpenLicense.Application.Commands.Products;
-using OpenLicense.Application.DTOs;
-using OpenLicense.Application.Queries.Products;
-using OpenLicense.Application.Services.Interfaces;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Application.Commands.Products;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Application.Queries.Products;
+using VorshanPass.Application.Services.Interfaces;
+using VorshanPass.Domain.Entities;
 
-namespace OpenLicense.Application.Handlers.Products;
+namespace VorshanPass.Application.Handlers.Products;
 
 public class CreateProductCommandHandler : IRequestHandler<CreateProductCommand, Product>
 {

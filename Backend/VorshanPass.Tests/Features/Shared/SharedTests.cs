@@ -1,4 +1,4 @@
-namespace OpenLicense.Tests.Features.Shared;
+namespace VorshanPass.Tests.Features.Shared;
 
 public class HealthTests
 {

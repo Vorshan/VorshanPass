@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Http;
 using System.Text.Json;
 
-namespace OpenLicense.Api.Middleware.ErrorHandling
+namespace VorshanPass.Api.Middleware.ErrorHandling
 {
     public class ExceptionHandlingMiddleware
     {

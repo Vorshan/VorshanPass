@@ -1,7 +1,7 @@
 using MediatR;
-using OpenLicense.Application.DTOs;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Domain.Entities;
 
-namespace OpenLicense.Application.Queries.Auth;
+namespace VorshanPass.Application.Queries.Auth;
 
 public record GetMeQuery(Guid UserId) : IRequest<User>;

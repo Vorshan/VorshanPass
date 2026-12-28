@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Http;
-using OpenLicense.Infrastructure.Auth;
+using VorshanPass.Infrastructure.Auth;
 
-namespace OpenLicense.Api.Middleware.Auth
+namespace VorshanPass.Api.Middleware.Auth
 {
     public class CookieToBearerMiddleware
     {

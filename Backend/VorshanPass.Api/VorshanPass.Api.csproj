@@ -1,8 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <AssemblyName>OpenLicense.Api</AssemblyName>
-    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>VorshanPass.Api</AssemblyName>
+    <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UserSecretsId>011a639b-d210-44be-8fdb-a43963bb0b90</UserSecretsId>
@@ -11,9 +11,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\OpenLicense.Application\OpenLicense.Application.csproj" />
-    <ProjectReference Include="..\OpenLicense.Domain\OpenLicense.Domain.csproj" />
-    <ProjectReference Include="..\OpenLicense.Infrastructure\OpenLicense.Infrastructure.csproj" />
+    <ProjectReference Include="..\VorshanPass.Application\VorshanPass.Application.csproj" />
+    <ProjectReference Include="..\VorshanPass.Domain\VorshanPass.Domain.csproj" />
+    <ProjectReference Include="..\VorshanPass.Infrastructure\VorshanPass.Infrastructure.csproj" />
   </ItemGroup>
 
   <ItemGroup>

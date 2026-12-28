@@ -1,11 +1,11 @@
 using MediatR;
-using OpenLicense.Application.Commands.Licenses;
-using OpenLicense.Application.DTOs;
-using OpenLicense.Application.Queries.Licenses;
-using OpenLicense.Application.Services.Interfaces;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Application.Commands.Licenses;
+using VorshanPass.Application.DTOs;
+using VorshanPass.Application.Queries.Licenses;
+using VorshanPass.Application.Services.Interfaces;
+using VorshanPass.Domain.Entities;
 
-namespace OpenLicense.Application.Handlers.Licenses;
+namespace VorshanPass.Application.Handlers.Licenses;
 
 public class CreateLicenseCommandHandler : IRequestHandler<CreateLicenseCommand, License>
 {

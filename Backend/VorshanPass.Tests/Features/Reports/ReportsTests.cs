@@ -1,4 +1,4 @@
-namespace OpenLicense.Tests.Features.Reports;
+namespace VorshanPass.Tests.Features.Reports;
 
 public class GenerateReportTests : TestBase
 {

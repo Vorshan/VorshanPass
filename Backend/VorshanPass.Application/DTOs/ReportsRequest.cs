@@ -1,4 +1,4 @@
-namespace OpenLicense.Application.DTOs;
+namespace VorshanPass.Application.DTOs;
 
 public class ReportDataDto
 {

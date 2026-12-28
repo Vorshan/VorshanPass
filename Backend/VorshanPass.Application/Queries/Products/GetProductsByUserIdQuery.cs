@@ -1,6 +1,6 @@
 using MediatR;
-using OpenLicense.Domain.Entities;
+using VorshanPass.Domain.Entities;
 
-namespace OpenLicense.Application.Queries.Products;
+namespace VorshanPass.Application.Queries.Products;
 
 public record GetProductsByUserIdQuery(Guid UserId) : IRequest<IEnumerable<Product>>;
