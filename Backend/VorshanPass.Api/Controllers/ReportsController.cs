@@ -29,7 +29,7 @@ public class ReportsController : ControllerBase
         var userId = User.GetUserId();
         var cacheKey = $"report:{userId}:{expiringDaysWarning ?? 7}";
 
-        if (_cache.TryGetValue(cacheKey, out byte[]? cachedPdf))
+        if (_cache.TryGetValue(cacheKey, out byte[]? cachedPdf) && cachedPdf is not null)
         {
             var fileName = $"VorshanPass_Report_{DateTime.UtcNow:yyyy-MM-dd}.pdf";
             return File(cachedPdf, "application/pdf", fileName);

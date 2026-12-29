@@ -3,12 +3,12 @@ namespace VorshanPass.Tests.Features.Shared;
 public class HealthTests
 {
     [Fact]
-    public void HealthEndpoint_ShouldReturnHealthy()
+    public async Task HealthEndpoint_ShouldReturnHealthy()
     {
-        var factory = new WebApplicationFactory<Program>();
+        using var factory = new WebApplicationFactory<Program>();
         var client = factory.CreateClient();
 
-        var response = client.GetAsync("/health").Result;
+        var response = await client.GetAsync("/health");
 
         response.StatusCode.Should().Be(HttpStatusCode.OK);
     }

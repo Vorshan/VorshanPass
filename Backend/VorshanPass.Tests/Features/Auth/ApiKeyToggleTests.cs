@@ -13,7 +13,7 @@ public class ApiKeyToggleTests : TestBase
         apiKey.Should().NotBeNull();
         apiKey!.IsActive.Should().BeTrue();
 
-        var togglePayload = new { ApiKeyId = apiKey.Id };
+        var togglePayload = new { ApiKeyId = apiKey!.Id };
         var toggleResponse = await Client.PutAsJsonAsync($"{ApiVersion.Path}/auth/apikey/toggle", togglePayload);
 
         toggleResponse.StatusCode.Should().Be(HttpStatusCode.OK);
@@ -37,11 +37,11 @@ public class ApiKeyToggleTests : TestBase
         var apiKey = await createResponse.Content.ReadFromJsonAsync<CreateApiKeyResponse>();
         apiKey.Should().NotBeNull();
 
-        var togglePayload = new { ApiKeyId = apiKey.Id };
+        var togglePayload = new { ApiKeyId = apiKey!.Id };
         var toggleResponse = await Client.PutAsJsonAsync($"{ApiVersion.Path}/auth/apikey/toggle", togglePayload);
         toggleResponse.StatusCode.Should().Be(HttpStatusCode.OK);
 
-        var toggleBackPayload = new { ApiKeyId = apiKey.Id };
+        var toggleBackPayload = new { ApiKeyId = apiKey!.Id };
         var toggleBackResponse = await Client.PutAsJsonAsync($"{ApiVersion.Path}/auth/apikey/toggle", toggleBackPayload);
         toggleBackResponse.StatusCode.Should().Be(HttpStatusCode.OK);
 
@@ -73,7 +73,7 @@ public class ApiKeyToggleTests : TestBase
         var (token2, user2) = await GetAuthenticatedUser("toggleother@test.com");
         Client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", token2);
 
-        var togglePayload = new { ApiKeyId = apiKey.Id };
+        var togglePayload = new { ApiKeyId = apiKey!.Id };
         var toggleResponse = await Client.PutAsJsonAsync($"{ApiVersion.Path}/auth/apikey/toggle", togglePayload);
 
         toggleResponse.StatusCode.Should().Be(HttpStatusCode.NotFound);
@@ -98,7 +98,7 @@ public class ApiKeyToggleTests : TestBase
         var apiKey = await createResponse.Content.ReadFromJsonAsync<CreateApiKeyResponse>();
         apiKey.Should().NotBeNull();
 
-        var togglePayload = new { ApiKeyId = apiKey.Id };
+        var togglePayload = new { ApiKeyId = apiKey!.Id };
         var toggleResponse = await Client.PutAsJsonAsync($"{ApiVersion.Path}/auth/apikey/toggle", togglePayload);
         toggleResponse.StatusCode.Should().Be(HttpStatusCode.OK);
 
