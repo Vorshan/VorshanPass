@@ -34,28 +34,29 @@ Edit `.env` with your credentials, setting values for:
 - **Email (SMTP):** `Email__Host`, `Email__Port`, `Email__Secure`, `Email__Username`, `Email__Password`, `Email__From`
 - **OpenTelemetry:** `OTEL_EXPORTER_OTLP_ENDPOINT` and `OTEL_EXPORTER_OTLP_HEADERS` for trace/metric export
 - **Frontend URLs:** `VITE_API_URL`, `VITE_SOURCE_URL`
+- **Auto-migration:** `DATABASE__AUTOMIGRATE` (true/false — runs pending EF Core migrations on API startup; off by default)
 
 ### 2. Backend Configuration
 
 The backend reads configuration with this priority:
 
-1. **Environment variables** (highest)
-2. `appsettings.Development.json`
-3. `appsettings.json` (base)
+1. **Environment variables** (highest) — from `.env` when running `dotnet run` locally, or from the process environment in Docker/CI
+2. `appsettings.Development.json` — **not tracked by git** (gitignored): create it locally if you want real credentials without env vars
+3. `appsettings.json` (base) — **versioned template with placeholder values only**; never commit real secrets here
 
-Important settings in `appsettings.json`:
+The keys live in `appsettings.json` under structured sections:
 
 ```text
-database_connection=...  # or DATABASE_CONNECTION (env var)
-Jwt__SecretKey=...
-Jwt__Issuer=VorshanPassApi
-Jwt__Audience=VorshanPassApiUsers
-REGISTRATION_ENABLED=true
-FrontendUrl=http://localhost:3000
-ReportSettings__IntervalMinutes=4320
-ReportSettings__ExpiryWarningDays=7
-ReportSettings__Enabled=true
+ConnectionStrings:DefaultConnection   # or DATABASE_CONNECTION / database_connection (env var)
+Jwt:SecretKey / Jwt:Issuer / Jwt:Audience
+FrontendUrl
+RegistrationEnabled
+Email:Host / Email:Port / Email:Secure / Email:Username / Email:Password / Email:From
+ReportSettings:IntervalMinutes / ReportSettings:ExpiryWarningDays / ReportSettings:Enabled
+Database:AutoMigrate                  # see below
 ```
+
+> **`Database:AutoMigrate`** — when `true`, the API runs pending EF Core migrations on startup (`dotnet ef database update` equivalent). Safe for single-instance deployments with in-sync migrations; if you scale out to multiple instances, enable a distributed migration lock (EF supports it via `IMigrationsLock`).
 
 ### 3. Frontend Configuration
 
@@ -88,4 +89,4 @@ Tests use SQLite file-based databases created automatically per test run. No set
 
 ## Environment Variables in Docker
 
-The `.env` file in the root is read by `docker-compose.yml` and exposes variables to the container including `ASPNETCORE_ENVIRONMENT`, `DATABASE_CONNECTION`, `JWT_SECRET_KEY`, `JWT_ISSUER`, `JWT_AUDIENCE`, `REGISTRATION_ENABLED`, all the `Email__*` settings, `FRONTEND_PORT`, `API_PORT`, the `VITE_*` frontend variables, and the `OTEL_EXPORTER_*` OpenTelemetry settings.
+The `.env` file in the root is read by `docker-compose.yml` and exposes variables to the container including `ASPNETCORE_ENVIRONMENT`, `DATABASE_CONNECTION`, `JWT_SECRET_KEY`, `JWT_ISSUER`, `JWT_AUDIENCE`, `REGISTRATION_ENABLED`, all the `Email__*` settings, `Database__AutoMigrate`, `FRONTEND_PORT`, `API_PORT`, the `VITE_*` frontend variables, and the `OTEL_EXPORTER_*` OpenTelemetry settings.

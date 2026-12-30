@@ -9,6 +9,7 @@ using VorshanPass.Infrastructure.Data;
 using VorshanPass.Infrastructure.Services;
 using DotNetEnv;
 using Microsoft.AspNetCore.HttpOverrides;
+using Microsoft.EntityFrameworkCore;
 using System.Text.Json.Serialization;
 using Microsoft.AspNetCore.Mvc.Versioning;
 using MediatR;
@@ -17,7 +18,7 @@ namespace VorshanPass.Api
 {
     public class Program
     {
-        public static void Main(string[] args)
+        public static async Task Main(string[] args)
         {
             Env.TraversePath().Load();
 
@@ -54,6 +55,30 @@ namespace VorshanPass.Api
             builder.Services.AddOpenApiConfiguration();
 
             var app = builder.Build();
+
+            // ── Database AutoMigration ───────
+            var loggerFactory = app.Services.GetRequiredService<ILoggerFactory>();
+            var logger = loggerFactory.CreateLogger<Program>();
+
+            var autoMigrate = builder.Configuration.GetValue<bool>("Database:AutoMigrate");
+            if (autoMigrate)
+            {
+                using var scope = app.Services.CreateScope();
+                var dbContext = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+
+                logger.LogInformation("Running EF Core migrations automatically...");
+
+                try
+                {
+                    await dbContext.Database.MigrateAsync().ConfigureAwait(false);
+                    logger.LogInformation("Database migrations completed successfully.");
+                }
+                catch (Exception ex)
+                {
+                    logger.LogError(ex, "An error occurred while migrating the database.");
+                    throw;
+                }
+            }
 
             // ── Forwarded Headers (for reverse proxy / Docker) ───────────
             var forwardedHeadersOptions = new ForwardedHeadersOptions
@@ -92,7 +117,7 @@ namespace VorshanPass.Api
 
             app.MapControllers();
 
-            app.Run();
+            await app.RunAsync();
         }
     }
 }

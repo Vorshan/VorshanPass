@@ -16,6 +16,8 @@ services:
       - Jwt__Audience=${JWT_AUDIENCE:-VorshanPassApiUsers}
       - REGISTRATION_ENABLED=${REGISTRATION_ENABLED:-true}
 
+      - Database__AutoMigrate=${DATABASE__AUTOMIGRATE:-false}
+
       - Email__Host=${Email__Host}
       - Email__Port=${Email__Port:-587}
       - Email__Secure=${Email__Secure:-false}

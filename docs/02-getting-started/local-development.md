@@ -46,6 +46,10 @@ dotnet ef database update --startup-project ../VorshanPass.Api
 
 This applies pending migrations to the database. For the first deployment, running this command will create the database schema from scratch.
 
+### Automatic Migration at Startup (alternative)
+
+Instead of running `dotnet ef database update` manually, you can let the API apply pending migrations on startup by setting `Database:AutoMigrate=true` in your config or via the environment variable `DATABASE__AUTOMIGRATE=true`. It is off by default and works well for single-instance deployments; horizontal scaling needs a distributed migration lock.
+
 ### Remove Last Migration (local)
 
 Navigate to `Backend/VorshanPass.Infrastructure/` and run:
