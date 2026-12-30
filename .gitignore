@@ -38,6 +38,14 @@ e2e/blob-report/
 # Security/load reports (local artifacts)
 security-reports/
 
+# Impeccable ephemeral output (audit reports/scores; keep audit/ignore.md tracked)
+.impeccable/audit/*
+!.impeccable/audit/ignore.md
+.impeccable/bin/
+.impeccable/staleness-check.json
+.impeccable/update-check.json
+.tmp-impeccable/
+
 # impeccable-ignore-start
 # Ephemeral output, runtime state, and per-dev overrides.
 # Shared project artifacts (.impeccable/config.json, design.json,
