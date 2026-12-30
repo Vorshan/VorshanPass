@@ -6,7 +6,7 @@ node
 bin
 obj
 package-lock.json
-appsettings.json
+appsettings.Development.json
 launch.json
 
 # Logs
